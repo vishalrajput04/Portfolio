@@ -24,7 +24,7 @@ const skillGroups = [
   },
   {
     title: "Tools & Version Control",
-    skills: ["Git", "GitHub", "VS Code", "Cursor", "IntelliJ IDEA"],
+    skills: ["Git", "GitHub", "VS Code"],
   },
   {
     title: "AI & Emerging Technologies",
