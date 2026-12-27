@@ -1,3 +1,4 @@
+
 import { ExternalLink, Github } from "lucide-react";
 
 const githubProfile = "https://github.com/vishalrajput04";
@@ -6,26 +7,42 @@ const projects = [
   {
     title: "CourseHub",
     description:
-      "A full-stack online course platform featuring user authentication, course management and enrollment functionality.",
+      "A full-stack e-learning platform built with React, Node.js, Express, and MongoDB, featuring user authentication, course browsing, enrollment management, and personalized enrolled courses.",
     github: "https://github.com/vishalrajput04/CourseHub",
     live: "https://course-hub-xi.vercel.app/",
     status: "Completed",
   },
   {
-    title: "ContextAI",
+    title: "VoiceMeet",
     description:
-      "An AI-powered conversational assistant built with the MERN stack, OpenAI APIs and a multi-agent architecture for context-aware interactions.",
+      "A real-time video conferencing application built with WebRTC, Socket.IO, React, and Node.js, featuring video meetings, live speech-to-text captions, screen sharing, meeting history, and multilingual communication capabilities.",
+    github: "https://github.com/vishalrajput04/VoiceMeet",
+    live: githubProfile,
+    status: "Completed",
+  },
+  {
+    title: "AeroConnect",
+    description:
+      "A full-stack airport systems integration platform designed to connect flight management, gate operations, baggage tracking, and passenger information through a centralized dashboard. Focuses on real-time event processing and operational data synchronization.",
     github: githubProfile,
     live: githubProfile,
     status: "In Progress",
   },
   {
-    title: "VoiceMeet",
+    title: "ContextAI",
     description:
-      "A real-time video conferencing application featuring WebRTC, Socket.IO, live captions, screen sharing and multilingual communication capabilities.",
-    github: "https://github.com/vishalrajput04/VoiceMeet",
+      "A MERN-based context-aware AI assistant integrating LLM APIs, conversational memory, selected-text understanding, and multi-agent orchestration to provide contextual responses and intelligent interactions.",
+    github: githubProfile,
     live: githubProfile,
-    status: "Completed",
+    status: "In Progress",
+  },
+  {
+    title: "ProjectPilot",
+    description:
+      "A self-learning software project estimation system designed for developers and software agencies to predict project cost, development effort, timelines, team requirements, and profitability. Planned Machine Learning integration will learn from historical project data to improve future estimations.",
+    github: githubProfile,
+    live: githubProfile,
+    status: "Upcoming",
   },
   {
     title: "Amazon Clone",
@@ -38,18 +55,10 @@ const projects = [
   {
     title: "Portfolio Website",
     description:
-      "A responsive personal portfolio built with React, Vite and Tailwind CSS to showcase my technical skills, projects and development journey.",
+      "A responsive personal portfolio built with React, Vite, and Tailwind CSS to showcase technical skills, projects, and development experience.",
     github: "https://github.com/vishalrajput04/Portfolio",
     live: "https://vishal-portfolio-lac-eight.vercel.app/",
     status: "Completed",
-  },
-  {
-    title: "AeroConnect",
-    description:
-      "A full-stack, real-time airport systems integration platform designed to connect flight management, gate operations, baggage tracking, and passenger information systems through a centralized dashboard. Built with React, Node.js, Express, MongoDB, and Socket.IO, it focuses on aviation API integration, real-time event processing, and operational data synchronization.",
-    github: githubProfile,
-    live: githubProfile,
-    status: "In Progress",
   },
 ];
 
