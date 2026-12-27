@@ -27,7 +27,6 @@ import {
   SiClaude,
   SiLeetcode,
   SiJsonwebtokens,
-  SiVisualStudioCode,
 } from "react-icons/si";
 
 import {
@@ -211,7 +210,6 @@ const skillGroups = [
       },
       {
         name: "VS Code",
-        icon: SiVisualStudioCode,
         color: "#007ACC",
         url: "https://code.visualstudio.com/docs",
       },
