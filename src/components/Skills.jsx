@@ -210,6 +210,7 @@ const skillGroups = [
       },
       {
         name: "VS Code",
+        icon: Code2,
         color: "#007ACC",
         url: "https://code.visualstudio.com/docs",
       },
